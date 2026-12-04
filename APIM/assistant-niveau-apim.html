@@ -194,6 +194,7 @@ li.on > .node.leaf .tag { background: #fff; color: #312e81; }
 .sources li { break-inside: avoid; margin-bottom: 6px; }
 .notice { display: flex; gap: 12px; align-items: flex-start; padding: 14px 18px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border); border-left: 5px solid var(--accent-2); font-size: 15px; color: var(--muted); box-shadow: var(--shadow); }
 .notice b { color: var(--text); }
+.disclaimer { margin-bottom: 24px; }
 footer { padding: 18px 0 36px; font-size: 13.5px; color: var(--faint); border-top: 1px solid var(--border); margin-top: 32px; }
 
 @media (prefers-reduced-motion: reduce) {
@@ -245,6 +246,9 @@ footer { padding: 18px 0 36px; font-size: 13.5px; color: var(--faint); border-to
 </header>
 
 <main class="wrap">
+  <aside class="notice disclaimer" aria-label="Avis de non-responsabilité">
+    <div><b>Avis de non-responsabilité.</b> Ce contenu est fourni à titre informatif et « tel quel », sans garantie quant à son exactitude, son exhaustivité ou son adéquation à vos besoins. Vérifiez les informations à jour et assumez la responsabilité de vos décisions et de leur mise en œuvre. Dans toute la mesure permise par la loi, l'auteur et le propriétaire du site déclinent toute responsabilité liée à l'utilisation de ce contenu.</div>
+  </aside>
   <form id="wiz" class="grid" aria-label="Assistant de choix du niveau Azure API Management">
     <div>
       <h2>Vos besoins</h2>
